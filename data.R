@@ -1,7 +1,7 @@
 # Read SS3 model files (4 main files are control, data, starter and forecast; there can be more)
 # and write CSV data tables
 
-# Before running the script in folder ./boot/initial/data/ss3 we have: 
+# Before running the script in folder ./boot/data/ss3 we have: 
 #         forecast.ss 
 #         sardine.ctl
 #         sardine.dat
@@ -28,7 +28,7 @@ library(r4ss)
 mkdir("data")
 
 # Read model files --------------------------------------------------------------
-inputs <- r4ss::SS_read(dir = "src/boot/initial/data/ss3", verbose = TRUE)
+inputs <- r4ss::SS_read(dir = "boot/data/ss3", verbose = TRUE)
 
 # Prepare TAF tables ------------------------------------------------------
 # the selection of data to save in the form of CSV should be user defined

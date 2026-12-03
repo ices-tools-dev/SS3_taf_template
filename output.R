@@ -19,6 +19,8 @@ stk <- readFLSss3("model/ss3")
 
 # Uncertainty ------------------------------------------------------------
 
+# The jabbamodel/ss3diags package provides the 'catch.type' argument, while
+# the nmfs-ost/ss3diags package does not, so we use the jabbamodel flavor
 mvln <- SSdeltaMVLN(out, mc=500, catch.type='Exp', plot=FALSE, verbose=FALSE)
 
 metsci <- mvlnFLQuants(mvln)
